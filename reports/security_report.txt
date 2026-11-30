@@ -1,0 +1,22 @@
+DEVSECOPS SECURITY ANALYSIS REPORT
+==================================
+
+Total Records: 200
+
+Vulnerability Severity:
+Vulnerability_Severity
+Critical    56
+Low         55
+Medium      47
+High        42
+
+Infrastructure Exposure:
+Public_Exposure
+Yes    108
+No      92
+
+CI/CD Pipeline Stages:
+CI_CD_Pipeline_Stage
+Test      71
+Deploy    66
+Build     63
